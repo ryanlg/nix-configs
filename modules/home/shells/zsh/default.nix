@@ -95,6 +95,8 @@ in
         "ssh#" = "ssh ${sshNoWarn}";
         "scp!" = "scp -ouser=root ${sshNoWarn}";
         "scp#" = "scp ${sshNoWarn}";
+
+        "ls" = "ls --color=auto";
       };
     };
 
